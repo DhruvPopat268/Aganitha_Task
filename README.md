@@ -17,6 +17,20 @@ Please wait if the first request feels slow.
 
 ---
 
+## 🏗️ System Architecture
+
+![System Architecture](demo/system_architecture.png)
+
+### Architecture Flow Explanation
+
+1. **User Creates Paste**: User fills form → CreatePaste component → API call → Backend validation → MongoDB storage
+2. **User Views Paste**: User visits URL → ViewPaste component → API call → Backend retrieval → View count increment
+3. **Direct HTML View**: User visits `/p/:id` → Backend renders HTML directly → No frontend involvement
+4. **Expiry Logic**: Backend checks TTL and view limits before serving content
+5. **Cold Start**: Render free tier sleeps when idle, first request takes 20-30 seconds
+
+---
+
 ## 🧱 Tech Stack
 
 ### Frontend
