@@ -13,7 +13,7 @@ connectDB();
 
 // Middleware
 app.use(cors({
-  origin: ['https://aganitha-task-sooty.vercel.app'],
+  origin: ['https://your-pastebin-lite.vercel.app'],
 }));
 app.use(express.json());
 
